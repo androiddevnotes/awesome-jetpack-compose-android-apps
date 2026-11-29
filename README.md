@@ -392,6 +392,12 @@
   
 ### Other
 
+- https://github.com/chongyangzhang92-hub/Sol-Next
+
+    - Sol Next — Fast, token-efficient open-source Android AI agent with isolated background virtual display, offline voice, BYOK / local Ollama support, and Apache-2.0 license (Android 10–16).
+
+    - Tech Stack = Jetpack Compose, Material 3, Kotlin, Coroutines, Rust 2024
+
 - https://github.com/prafullmishra/JetComposer
 
     - Collection of UIs and Animations built with Jetpack Compose for Android
