@@ -40,6 +40,12 @@
 
 ### MVVM
 
+- https://gitlab.com/YKupriyanov/NullMessenger
+
+    - Zero-identity ephemeral peer-to-peer messenger disguised as a working calculator with a shared C++20 NDK cryptographic core and 3-hop onion routing.
+
+    - Tech Stack = Kotlin, Jetpack Compose, Coroutines + StateFlow, ViewModel, JNI / Android NDK (C++20), ChaCha20-Poly1305, X25519
+
 - https://github.com/keygenqt/android-DemoCompose
 
     - Demo Rive Gauche
