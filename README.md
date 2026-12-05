@@ -364,6 +364,12 @@
     
     - Tech Stack - Compose, Coroutines, Dagger Hilt, Compose Navigation, Room, DataStore, Flow, LiveData, ViewModel, Accompanist
 
+- https://github.com/MasFana/FanaCumik-App
+
+    - Manga and webtoon reader for Android, Desktop and Web sharing one Compose Multiplatform UI, with a source catalog, tiled HD long-strip webtoon reader, paged RTL/LTR modes, offline chapter downloads and SQLite reading history.
+
+    - Tech Stack = Kotlin Multiplatform, Compose Multiplatform, Coroutines + Flow, ViewModel, Ktor, Coil, androidx.sqlite, DataStore
+
 ### MVI
 
 - https://github.com/vipulasri/JetDelivery
