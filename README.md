@@ -364,6 +364,12 @@
     
     - Tech Stack - Compose, Coroutines, Dagger Hilt, Compose Navigation, Room, DataStore, Flow, LiveData, ViewModel, Accompanist
 
+- https://github.com/LexianLix/ondune
+
+    - 6MB native Android music client with liquid-glass vinyl UI, word-by-word bilingual lyrics, 32-bit DSP, zero ads
+
+    - Tech Stack = Kotlin, Compose, Media3, Hilt, Room, Coroutines, Flow
+
 ### MVI
 
 - https://github.com/vipulasri/JetDelivery
