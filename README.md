@@ -364,6 +364,12 @@
     
     - Tech Stack - Compose, Coroutines, Dagger Hilt, Compose Navigation, Room, DataStore, Flow, LiveData, ViewModel, Accompanist
 
+- https://github.com/jubayer00j/SameBeat
+
+    - Listen together, perfectly in sync — real-time synced YouTube Music rooms with shared queue, live time-synced lyrics with offline romanization, and room chat. Pure audio, OLED dark, zero bloat.
+
+    - Tech Stack = Jetpack Compose, MVVM, Coroutines + StateFlow, Media3 ExoPlayer, Firebase Realtime Database, Room, Coil, Navigation
+
 ### MVI
 
 - https://github.com/vipulasri/JetDelivery
