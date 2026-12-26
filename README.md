@@ -40,6 +40,12 @@
 
 ### MVVM
 
+- https://github.com/ShashankS1011/Annapurna
+
+    - Offline-first, zero-tracker native Android family cookbook, 7-day meal planner, and hands-free kitchen assistant.
+
+    - Tech Stack = Java 11, Room v10, ViewModel, LiveData, ComposeView Macro Chart, Material 3, Media3 ExoPlayer
+
 - https://github.com/keygenqt/android-DemoCompose
 
     - Demo Rive Gauche
